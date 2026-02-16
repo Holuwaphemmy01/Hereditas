@@ -21,7 +21,7 @@ import {
 
 const config = getDefaultConfig({
   appName: 'Hereditas',
-  projectId: 'YOUR_PROJECT_ID',
+  projectId: import.meta.env.VITE_WALLET_CONNECT_PROJECT_ID || 'YOUR_PROJECT_ID',
   chains: [mainnet, sepolia, hardhat],
   ssr: false,
 });
