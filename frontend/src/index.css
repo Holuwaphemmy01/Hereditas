@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-bg-primary text-text-primary min-h-screen bg-fixed font-sans antialiased;
+    background-image: 
+      radial-gradient(circle at 15% 50%, rgba(59, 130, 246, 0.08), transparent 25%),
+      radial-gradient(circle at 85% 30%, rgba(16, 185, 129, 0.05), transparent 25%);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-3 px-6 py-3 rounded-xl font-semibold text-base transition-all duration-200 border-none cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed disabled:grayscale;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-br from-primary to-primary-hover text-white shadow-lg hover:-translate-y-px hover:shadow-xl disabled:hover:translate-y-0;
+  }
+
+  .btn-success {
+    @apply bg-gradient-to-br from-success to-emerald-600 text-white shadow-lg hover:-translate-y-px hover:shadow-xl disabled:hover:translate-y-0;
+  }
+
+  .btn-danger {
+    @apply bg-gradient-to-br from-danger to-red-600 text-white shadow-lg hover:-translate-y-px hover:shadow-xl disabled:hover:translate-y-0;
+  }
+
+  .btn-outline {
+    @apply bg-transparent border-2 border-white/10 text-text-primary hover:border-primary hover:text-primary;
+  }
+
+  .glass-card {
+    @apply bg-bg-card border border-white/10 rounded-2xl overflow-hidden shadow-xl backdrop-blur-md;
+  }
+
+  .input-field {
+    @apply w-full bg-bg-secondary border border-white/10 rounded-xl px-4 py-3 text-text-primary text-base transition-all focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20;
+  }
+}
